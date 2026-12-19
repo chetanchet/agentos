@@ -1,0 +1,15 @@
+[package]
+name = "agentos"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "agentos"
+path = "src/main.rs"
+
+[dependencies]
+agent-common = { path = "../agent-common" }
+agent-init = { path = "../agent-init" }
+agent-shell = { path = "../agent-shell" }
+agent-runtime = { path = "../agent-runtime" }

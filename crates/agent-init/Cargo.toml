@@ -1,0 +1,11 @@
+[package]
+name = "agent-init"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+agent-common = { path = "../agent-common" }
+agent-shell = { path = "../agent-shell" }
+agent-runtime = { path = "../agent-runtime" }
+libc = "0.2"
